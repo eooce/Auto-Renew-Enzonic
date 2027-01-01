@@ -20,7 +20,7 @@
 登录账户，点击下方地址直达创建密钥页面，创建时过期时间选择`Never`
 创建地址：https://panel.enzonic.com/account/api
 
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/7e2c6494-e1a7-46bc-8a22-7813a3766352" />
+<img width="600" height="480" alt="image" src="https://github.com/user-attachments/assets/7e2c6494-e1a7-46bc-8a22-7813a3766352" />
 
 
 ### 代理格式（确认在v2rayN里使用正常的节点）
