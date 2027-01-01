@@ -13,10 +13,13 @@ jobs:
   keep-awake:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    
+    permissions:
+      contents: write
+      actions: write
     steps:
-      - name: checkout
+      - name: Checkout
         uses: actions/checkout@v6
+
       - name: ⚙ 设置 Python
         uses: actions/setup-python@v6
         with:
