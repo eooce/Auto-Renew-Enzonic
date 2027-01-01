@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
+from __future__ import annotations
 import os
 import re
 import sys
@@ -11,7 +12,6 @@ import logging
 import argparse
 import urllib.parse
 import urllib.request
-from __future__ import annotations
 from datetime import datetime, timedelta, timezone
 
 # 从环境变量获取账号密码和 TG 配置
